@@ -1,0 +1,8 @@
+[Unit]
+Description=Waydroid Session
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/waydroid session start
+ExecStop=/usr/bin/waydroid session stop
